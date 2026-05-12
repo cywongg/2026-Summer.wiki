@@ -1,3 +1,4 @@
+~~~
 <p><strong>Background knowledge you need:</strong></p>
 <p>Python's memory model and garbage collection (reference counting + cyclic GC). The GIL — what it is, why it exists, when it matters, when it doesn't. The difference between multiprocessing, multithreading, and asyncio — when to use each. Python's data model (dunder methods, descriptors, metaclasses at a conceptual level). Generators and iterators (lazy evaluation, memory efficiency). Context managers and resource management. Decorators (including functools.wraps, decorator factories). Type hints and their role in large codebases. Python packaging and dependency management. Profiling and optimization (cProfile, line_profiler, memory_profiler).</p>
 <h1>Python Deep Dive — Full Conceptual Breakdown</h1>
@@ -1545,4 +1546,4 @@ def sync_entry_point():
 </ul>
 </li>
 </ul>
-<!-- notionvc: f8552eda-b07d-4d6d-85d7-543083719ec6 -->
+~~~
